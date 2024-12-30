@@ -1,1 +1,1 @@
-Welcome to the db wiki!
+Welcome to the Universal-DB wiki!
