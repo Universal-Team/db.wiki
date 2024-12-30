@@ -3,29 +3,38 @@
 	"github": "yourname/myproject",
 	"Author": "Me",
 	"title": "My Cool Project",
+	"description": "This is a cool project for 3DS",
+	"website": "https://yourname.example/myproject",
 	"systems": ["3DS"],
 	"categories": ["game"],
 	"unique_ids": [123456],
+	"download_filter": "-(3ds|nds)\\.zip",
 	"image": "https://raw.githubusercontent.com/yourname/myproject/main/meta/banner.png",
 	"icon": "https://raw.githubusercontent.com/yourname/myproject/main/meta/icon.png",
 	"long_description": "This is a really cool app, you can even put *Markdown* here!",
+	"autogen_scripts": true,
 	"script_message": "This will be shown at the end of the script if auto-generated.\n\nDo not use this unless you have very important info.",
-	"script": { ... see below ... }
+	"scripts": {... see below ...},
+	"archive": {... see below ...}
 }
 ```
 
-**Only** necessary items should be included, remove all unnecessary items.
+**Only** necessary items should be included, remove all unnecessary items. I think I included everything remotely common here, but *anything* that gets scraped can be overridden here, if you should need to.
 
 - `github`: **Required** (assuming the app is on GitHub, search the repo for BitBucket and GitLab examples), completely manually filled apps are supported, but git repos are strongly preferred
 - `author`: Autofilled from your GitHub **name** (not username), only fill if different
-- `title`: Autofilled from the GitHub repository name, only fill if different
+- `title`: Autofilled from the GitHub repos name, only fill if different
+- `description`: Autofilled from GitHub repo description, shown in Universal-Updater, only fill if different
+- `website`: Effectively defaults to your GitHub repo
 - `systems`: `DS` and/or `3DS`
 - `categories`: Any combination of`game`, `emulator`, `app`, `utility`, `save-tool`, `firm`, `luma3ds` **do not** just make up new categories, but you can make suggestions
 - `unique_ids`: This is the `UniqueId` value in your .rsf file, but in decimal **JSON will not take hexadecimal**
+- `download_filter`: U-DB tries to exclude all unwanted files with a blacklist, but if you have something falling through that put a whitelist regex here
 - `image`: Preferably a 3DS CIA banner image, but any large(ish) image to show on the website
 - `icon`: Preferably a 32x32 (DS) or 48x48 (3DS) icon, but any small preferably square icon can work, falls back to your profile picture if omitted
+- `autogen_scripts`: **only** useful if `true`, makes U-DB still automatically generate more scripts even if you have a manual script, niche but useful if you have say a 3DSX in a folder and a CIA directly (plz dont do that, but a lot of old apps did)
 
-## Scripts
+## Scripts 
 I strongly recommend uploading your CIA, 3DSX, NDS files individually as Universal-DB's scripts will handle everything automatically, no scripts at all! If you need support files, you'll need a custom script. See the [Universal-Updater wiki](https://github.com/Universal-Team/Universal-Updater/wiki/scripts) for more information. They follow the same structure, inside a block named `"scripts"`. This is a common template, regex is supported at several points, search the repo for examples.
 ```json
 	"scripts": {
