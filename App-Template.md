@@ -14,6 +14,8 @@ This is what most apps actually need/want to provide. Upload your builds directl
 - `systems`: `DS` and/or `3DS`
 - `categories`: Any combination of`game`, `emulator`, `app`, `utility`, `save-tool`, `firm`, `luma3ds` **do not** just make up new categories, but you can make suggestions
 - `unique_ids`: This is the `UniqueId` value in your .rsf file, but in decimal **JSON will not take hexadecimal**
+- `image`: Preferably a 3DS CIA banner image, but any large(ish) image to show on the website
+- `icon`: Preferably a 32x32 (DS) or 48x48 (3DS) icon, but any small preferably square icon can work, falls back to your profile picture if omitted
 
 ## Advanced features
 ```json
@@ -45,8 +47,6 @@ This is what most apps actually need/want to provide. Upload your builds directl
 - `description`: Autofilled from GitHub repo description, shown in Universal-Updater, only fill if different
 - `website`: Effectively defaults to your GitHub repo
 - `download_filter`: U-DB tries to exclude all unwanted files with a blacklist, but if you have something falling through that put a whitelist regex here
-- `image`: Preferably a 3DS CIA banner image, but any large(ish) image to show on the website
-- `icon`: Preferably a 32x32 (DS) or 48x48 (3DS) icon, but any small preferably square icon can work, falls back to your profile picture if omitted
 - `autogen_scripts`: **only** useful if `true`, makes U-DB still automatically generate more scripts even if you have a manual script, niche but useful if you have say a 3DSX in a folder and a CIA directly (plz dont do that, but a lot of old apps did)
 
 ### Archives
