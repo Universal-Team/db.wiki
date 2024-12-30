@@ -60,7 +60,7 @@ I strongly recommend uploading your CIA, 3DSX, NDS files individually as Univers
 
 ## Archives
 This exists as a simpler way to extract files from a zip. Again, I suggest not using zips it usually slows things down on 3DS. This supports some rather advanced regex (see Angband) and extracting multiple files (see 3DSController).
-```json
+```js
 	"archive": {
 		"myapp.zip": { // Name of the GitHub artifact
 			"myapp.3dsx": [ // Name to display in Universal-Updater
