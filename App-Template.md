@@ -14,7 +14,7 @@ This is what most apps actually need/want to provide. Upload your builds directl
 - `systems`: `DS` and/or `3DS`
 - `categories`: Any combination of`game`, `emulator`, `app`, `utility`, `save-tool`, `firm`, `luma3ds` **do not** just make up new categories, but you can make suggestions
 - `unique_ids`: This is the `UniqueId` value in your .rsf file, but in decimal **JSON will not take hexadecimal**
-- `image`: Preferably a 3DS CIA banner image, but any large(ish) image to show on the website
+- `image`: Preferably a 3DS CIA banner image, but any large(ish) image to show on the website, can be omitted and the icon will be used
 - `icon`: Preferably a 32x32 (DS) or 48x48 (3DS) icon, but any small preferably square icon can work, falls back to your profile picture if omitted
 
 ## Advanced features
