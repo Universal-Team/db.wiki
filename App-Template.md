@@ -67,6 +67,20 @@ I strongly recommend uploading your CIA, 3DSX, NDS files individually as Univers
 	}
 ```
 
+## Example
+This is what most apps actually need/want to provide. Upload your builds directly to your GitHub release, no zips. Put screenshots as PNG in `/docs/assets/images/screenshots/[slug]` (400x480; no screen gap, 1x resolution, with the left and right of the bottom screen cut out to transparency!) if desired.
+```json
+{
+	"github": "yourname/myproject",
+	"systems": ["3DS"],
+	"categories": ["game"],
+	"unique_ids": [123456],
+	"image": "https://raw.githubusercontent.com/yourname/myproject/main/meta/banner.png",
+	"icon": "https://raw.githubusercontent.com/yourname/myproject/main/meta/icon.png",
+	"long_description": "This is a *really* cool app!",
+}
+```
+
 ## Archives
 This exists as a simpler way to extract files from a zip. Again, I suggest not using zips it usually slows things down on 3DS. This supports some rather advanced regex (see Angband) and extracting multiple files (see 3DSController).
 ```js
