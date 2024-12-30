@@ -49,7 +49,22 @@ This is what most apps actually need/want to provide. Upload your builds directl
 - `icon`: Preferably a 32x32 (DS) or 48x48 (3DS) icon, but any small preferably square icon can work, falls back to your profile picture if omitted
 - `autogen_scripts`: **only** useful if `true`, makes U-DB still automatically generate more scripts even if you have a manual script, niche but useful if you have say a 3DSX in a folder and a CIA directly (plz dont do that, but a lot of old apps did)
 
-## Scripts 
+### Archives
+This exists as a simpler way to extract files from a zip. Again, I suggest not using zips it usually slows things down on 3DS. This supports some rather advanced regex (see Angband) and extracting multiple files (see 3DSController).
+```js
+	"archive": {
+		"myapp.zip": { // Name of the GitHub artifact
+			"myapp.3dsx": [ // Name to display in Universal-Updater
+				"myapp.3dsx" // Path within the zip
+			],
+			"myapp.cia": [ // Name to display in Universal-Updater
+				"myapp.cia" // Path within the zip
+			]
+		}
+	}
+```
+
+### Scripts 
 I strongly recommend uploading your CIA, 3DSX, NDS files individually as Universal-DB's scripts will handle everything automatically, no scripts at all! If you need support files, you'll need a custom script. See the [Universal-Updater wiki](https://github.com/Universal-Team/Universal-Updater/wiki/scripts) for more information. They follow the same structure, inside a block named `"scripts"`. This is a common template, regex is supported at several points, search the repo for examples.
 ```json
 	"scripts": {
@@ -79,20 +94,5 @@ I strongly recommend uploading your CIA, 3DSX, NDS files individually as Univers
 				"file": "/myapp.zip"
 			}
 		]
-	}
-```
-
-## Archives
-This exists as a simpler way to extract files from a zip. Again, I suggest not using zips it usually slows things down on 3DS. This supports some rather advanced regex (see Angband) and extracting multiple files (see 3DSController).
-```js
-	"archive": {
-		"myapp.zip": { // Name of the GitHub artifact
-			"myapp.3dsx": [ // Name to display in Universal-Updater
-				"myapp.3dsx" // Path within the zip
-			],
-			"myapp.cia": [ // Name to display in Universal-Updater
-				"myapp.cia" // Path within the zip
-			]
-		}
 	}
 ```
