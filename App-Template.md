@@ -10,7 +10,7 @@
 	"icon": "https://raw.githubusercontent.com/yourname/myproject/main/meta/icon.png",
 	"long_description": "This is a really cool app, you can even put *Markdown* here!",
 	"script_message": "This will be shown at the end of the script if auto-generated.\n\nDo not use this unless you have very important info.",
-
+	"script": { ... see below ... }
 }
 ```
 
