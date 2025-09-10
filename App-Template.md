@@ -1,5 +1,5 @@
 ## Example
-This is what most apps actually need/want to provide. Upload your builds directly to your GitHub release, no zips. Put screenshots as PNG in `/docs/assets/images/screenshots/[slug]` (400x480; no screen gap, 1x resolution, with the left and right of the bottom screen cut out to transparency!) if desired.
+This is what most apps actually need/want to provide. Upload your builds directly to your GitHub release, no zips. Put screenshots as PNG in `/docs/assets/images/screenshots/[slug]` (400x480; no screen gap, 1x resolution, ideally with the left and right of the bottom screen cut out to transparency and optimized) if desired.
 
 
 Create this at `/source/apps/[slug].json`. Your app's slug is the title, all lowercase, no 'special' characters, with spaces to `-`. ("My Cool App" -> "my-cool-app.json")
