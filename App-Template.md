@@ -24,7 +24,7 @@ Create this at `/source/apps/[slug].json`. Your app's slug is the title, all low
 ```json
 {
 	"github": "yourname/myproject",
-	"Author": "Me",
+	"author": "Me",
 	"title": "My Cool Project",
 	"description": "This is a cool project for 3DS",
 	"website": "https://yourname.example/myproject",
