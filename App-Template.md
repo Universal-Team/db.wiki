@@ -54,7 +54,7 @@ Create this at `/source/apps/[slug].json`. Your app's slug is the title, all low
 
 ## Advanced features
 ### Archives
-This exists as a simpler way to extract files from a zip. Again, I suggest not using zips it usually slows things down on 3DS. This supports some rather advanced regex (see Angband) and extracting multiple files (see 3DSController).
+This exists as a simpler way to extract files from a zip. Again, I suggest not using zips it usually slows things down on 3DS. This supports some rather advanced regex (see [Angband](https://github.com/Universal-Team/db/blob/e1328639c68ea3442eb510e408d99e778655917c/source/apps/angband.json#L22-L39)) and extracting multiple files (see [3DSController](https://github.com/Universal-Team/db/blob/e1328639c68ea3442eb510e408d99e778655917c/source/apps/3dscontroller.json#L14-L25)). Note that files will only be extracted per default rules, if you also need to specific custom locations then use a script.
 ```js
 	"archive": {
 		"myapp.zip": { // Name of the GitHub artifact
