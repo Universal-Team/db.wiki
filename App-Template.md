@@ -1,4 +1,4 @@
-## Example
+## Basic example
 This is what most apps actually need/want to provide. Upload your builds directly to your GitHub release, no zips. Put screenshots as PNG in `/docs/assets/images/screenshots/[slug]` (400x480; no screen gap, 1x resolution, ideally with the left and right of the bottom screen cut out to transparency and optimized) if desired.
 
 
@@ -20,7 +20,7 @@ Create this at `/source/apps/[slug].json`. Your app's slug is the title, all low
 - `image`: Preferably a 3DS CIA banner image, but any large(ish) image to show on the website, can be omitted and the icon will be used
 - `icon`: Preferably a 32x32 (DS) or 48x48 (3DS) icon, but any small preferably square icon can work, falls back to your profile picture if omitted
 
-## Advanced features
+## Complex example
 ```json
 {
 	"github": "yourname/myproject",
@@ -52,6 +52,7 @@ Create this at `/source/apps/[slug].json`. Your app's slug is the title, all low
 - `download_filter`: U-DB tries to exclude all unwanted files with a blacklist, but if you have something falling through that put a whitelist regex here
 - `autogen_scripts`: **only** useful if `true`, makes U-DB still automatically generate more scripts even if you have a manual script, niche but useful if you have say a 3DSX in a folder and a CIA directly (plz dont do that, but a lot of old apps did)
 
+## Advanced features
 ### Archives
 This exists as a simpler way to extract files from a zip. Again, I suggest not using zips it usually slows things down on 3DS. This supports some rather advanced regex (see Angband) and extracting multiple files (see 3DSController).
 ```js
