@@ -69,7 +69,7 @@ This exists as a simpler way to extract files from a zip. Again, I suggest not u
 ```
 
 ### Scripts 
-I strongly recommend uploading your CIA, 3DSX, NDS files individually as Universal-DB's scripts will handle everything automatically, no scripts at all! If you need support files, you'll need a custom script. See the [Universal-Updater wiki](https://github.com/Universal-Team/Universal-Updater/wiki/scripts) for more information. They follow the same structure, inside a block named `"scripts"`. This is a common template, regex is supported at several points, search the repo for examples.
+I strongly recommend uploading your CIA, 3DSX, NDS files individually as Universal-DB's scripts will handle everything automatically, no scripts at all! If you need support files, you'll need a custom script. See the [Universal-Updater wiki](https://github.com/Universal-Team/Universal-Updater/wiki/scripts) for more information. They follow the same structure, inside a block named `"scripts"`. This is a common template, regex is supported at several points, search the repo for examples. Scripts are even able to ask the user questions and react accordingly, however this should be avoided if possible as the entire queue will pause until the question is answered.
 ```json
 	"scripts": {
 		"myapp.cia": [
